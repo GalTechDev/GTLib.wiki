@@ -3,7 +3,9 @@
 # How to use Image()
 ## Instance
 ### I recommend you to use class object
-`self.image = GTlib.Image(0,0,"path")`
+`self.image = GTlib.Image(x,y,"path")`
+
+here parameter design : `x` position, `y` position, `path` of the picture
 ## Drawing
 You probably have a draw loop; in this loop, add:
 
