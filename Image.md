@@ -1,6 +1,6 @@
 # How to use Image()
 ## Instance
-### I recomand you tu use class object
+### I recommend you to use class object
 `self.image = GTlib.Image(0,0,"path")`
 ## Drawing
 You probably have a draw loop, in this loop add:
@@ -9,3 +9,8 @@ You probably have a draw loop, in this loop add:
 
 You can also use a pygame sprite group use `self.all_sprites.add(self.background)` after instance, then add `self.allsprites.draw(screen)` in draw loop.
 
+## Additional Function
+### rescale
+`self.image.rescale(size_x,size_y)`
+
+`size_x` and `size_y` is two `int`. They are the new size for the image. 
