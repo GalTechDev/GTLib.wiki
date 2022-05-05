@@ -16,7 +16,7 @@ You can also use a pygame sprite group. Use `self.all_sprites.add(self.backgroun
 
 ## Additional Function
 ### set_pos()
-
+`self.image.set_pos(x,y)` with `x` an integer that replace the `x` position; `y` an integer that replace the `y` position.
 
 ### rescale()
 `self.image.rescale(size_x,size_y)`
