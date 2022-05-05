@@ -17,6 +17,11 @@ Additional argument :
 
 `hidden` to hide `rect `of the object, type `bool` : `True` to hide, `False` to show.
 
+## Drawing
+You probably have a draw loop; in this loop, add:
+
+`self.text.draw(screen)`
+
 ## Additional Function
 ### set_text()
 `self.text.set_text(new_text)` with `new_text` a string that replace the old text
