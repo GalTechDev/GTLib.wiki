@@ -7,7 +7,15 @@
 
 here parameter design : `x` position, `y` position, `w` weight, `h` height, `text` the text to display
 
-Additional argument : `data` to stock what you want (don't interact with the visible text) , `color` for the text color, `font` for the text size, type `pygame.font.Font(None, text_size)` with `text_size` an integer, or type `pygame.font.SysFont("font", text_size)` with `font` a string and `text_size` an integer.
+Additional argument : 
+
+`data` to stock what you want (don't interact with the visible text) , 
+
+`color` for the text color, 
+
+`font` for the text size, type `pygame.font.Font(None, text_size)` with `text_size` an integer, or type `pygame.font.SysFont("font", text_size)` with `font` a string and `text_size` an integer.
+
+`hidden` to hide `rect `of the object, type `bool` : `True` to hide, `False` to show.
 
 ## Additional Function
 ### set_text()
