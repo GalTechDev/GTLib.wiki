@@ -2,7 +2,8 @@
 ###  Image() is a simple way to manage image on your interface.
 # How to use Image()
 ## Instance
-### I recommend you to use class object
+I recommend you to use class object.
+
 `self.image = GTlib.Image(x,y,"path")`
 
 here parameter design : `x` position, `y` position, `path` of the picture
