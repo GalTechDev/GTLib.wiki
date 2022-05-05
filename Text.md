@@ -2,7 +2,8 @@
 ### Text() allow you to add text on your interface.
 #How to use Text()
 ## Instance
-### I recommend you to use class object
+I recommend you to use class object.
+
 `self.text = GTlib.Text(x,y,w,h,text)`
 
 here parameter design : `x` position, `y` position, `w` weight, `h` height, `text` the text to display
