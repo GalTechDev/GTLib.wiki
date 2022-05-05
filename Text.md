@@ -24,6 +24,11 @@ You probably have a draw loop; in this loop, add:
 `self.text.draw(screen)`
 
 ## Additional Function
+### set_pos()
+`self.text.set_text(x,y)` with `x` an integer that replace the `x` position; `y` an integer that replace the `y` position.
+
+If you want to change only `x` or `y` : `self.text.set_text(x=...)` or `self.text.set_text(y=...)`
+
 ### set_text()
 `self.text.set_text(new_text)` with `new_text` a string that replace the old text
 
