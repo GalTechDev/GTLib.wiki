@@ -15,7 +15,7 @@ Additional argument :
 
 `font` for the text size, type `pygame.font.Font(None, text_size)` with `text_size` an integer, or type `pygame.font.SysFont("font", text_size)` with `font` a string and `text_size` an integer.
 
-`hidden` to hide `rect `of the object, type `bool` : `True` to hide, `False` to show.
+`hidden` to hide `rect` of the object, type `bool` : `True` to hide, `False` to show.
 
 ## Drawing
 You probably have a draw loop; in this loop, add:
