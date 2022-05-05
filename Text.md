@@ -25,7 +25,7 @@ You probably have a draw loop; in this loop, add:
 
 ## Additional Function
 ### set_pos()
-`self.text.set_text(x,y)` with `x` an integer that replace the `x` position; `y` an integer that replace the `y` position.
+`self.text.set_pos(x,y)` with `x` an integer that replace the `x` position; `y` an integer that replace the `y` position.
 
 If you want to change only `x` or `y` : `self.text.set_text(x=...)` or `self.text.set_text(y=...)`
 
