@@ -15,6 +15,9 @@ You probably have a draw loop; in this loop, add:
 You can also use a pygame sprite group. Use `self.all_sprites.add(self.background)` after instance, then add `self.allsprites.draw(screen)` in draw loop.
 
 ## Additional Function
+### set_pos()
+
+
 ### rescale()
 `self.image.rescale(size_x,size_y)`
 
